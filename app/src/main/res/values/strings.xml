@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">نوای آرامش</string>
+    <string name="app_slogan">آرامش در هر روز، نور در هر لحظه</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_calendar">تقویم</string>
+    <string name="nav_dhikr">دعا شمار</string>
+    <string name="nav_myket">مایکت</string>
+    <string name="nav_contact">تماس با ما</string>
+    <string name="nav_reminders">یادآورها</string>
+    <string name="nav_prayer_times">اوقات شرعی</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Myket Tribute -->
+    <string name="myket_tribute_title">قدردانی از مایکت</string>
+    <string name="myket_tribute_subtitle">همراه ارزشمند انتشار نوای آرامش</string>
+    <string name="myket_thank_you_message">با سپاس از مایکت، همراه ارزشمند ما در مسیر انتشار و ارائه نوای آرامش به کاربران عزیز.</string>
+    <string name="myket_release_celebration">به مناسبت انتشار رسمی اپلیکیشن نوای آرامش در مایکت، از همراهی و اعتماد شما سپاسگزاریم.</string>
+    <string name="myket_open_button">مشاهده برنامه در مایکت</string>
+    <string name="myket_footer">با عشق، برای آرامش شما ❤️</string>
+
+    <!-- Contact Us -->
+    <string name="contact_title">تماس با ما</string>
+    <string name="contact_subtitle">ارتباط مستقیم با تیم توسعه و کانال رسمی نوای آرامش</string>
+    <string name="contact_eitaa_personal_title">ارتباط از طریق ایتا</string>
+    <string name="contact_eitaa_channel_title">کانال رسمی ایتا</string>
+    <string name="contact_email_title">ایمیل</string>
+    <string name="contact_dev_title">ارتباط با توسعه</string>
+    <string name="contact_copyright_title">برنامه کپی‌رایت</string>
+    <string name="developer_name">محمد سامیار آسپنون</string>
+    <string name="dev_group_name">API110</string>
+    <string name="eitaa_personal_id">&#64;api1100</string>
+    <string name="eitaa_channel_id">&#64;app_api110</string>
+    <string name="developer_email">Mohammad12&#64;vatanmail.ir</string>
+
+    <!-- Actions & Feedback -->
+    <string name="action_copy">کپی</string>
+    <string name="action_open">باز کردن</string>
+    <string name="copied_to_clipboard">در حافظه کپی شد</string>
+    <string name="cannot_open_link">برنامه‌ای برای باز کردن پیوند یافت نشد؛ لینک کپی شد.</string>
+    <string name="settings_saved">تنظیمات با موفقیت ذخیره شد</string>
+</resources>

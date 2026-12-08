@@ -1,0 +1,6 @@
+{
+  "name": "نوای آرامش",
+  "description": "اپلیکیشن معنوی و آرامش‌بخش نوای آرامش با تقویم، شمارنده دعا، یادآورهای آرامش، صفحه قدردانی از مایکت، تماس با ما و انیمیشن‌های زنده با تم سرمه‌ای و طلایی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
